@@ -64,7 +64,7 @@ export function UpdateUserModal({ allAppoint, onUpdateSuccess }) {
             <Button
                 variant="secondary"
                 onPress={() => setIsOpen(true)}
-                className="flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 text-blue-600 font-medium hover:bg-blue-100 transition"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-blue-50 text-blue-600 text-sm font-medium hover:bg-blue-100 transition"
             >
                 <FaUserEdit /> Edit
             </Button>
@@ -72,7 +72,7 @@ export function UpdateUserModal({ allAppoint, onUpdateSuccess }) {
             <Modal isOpen={isOpen} onOpenChange={setIsOpen}>
                 <Modal.Backdrop>
                     <Modal.Container placement="auto">
-                        <Modal.Dialog className="sm:max-w-md">
+                        <Modal.Dialog className="w-[95vw] sm:max-w-lg max-h-[90vh] overflow-y-auto">
                             <Modal.CloseTrigger />
 
                             <Modal.Header>
@@ -82,10 +82,10 @@ export function UpdateUserModal({ allAppoint, onUpdateSuccess }) {
                                 <Modal.Heading>Update Appointment Details</Modal.Heading>
                             </Modal.Header>
 
-                            <Modal.Body className="p-6">
+                            <Modal.Body className="p-4 sm:p-6">
                                 <Surface variant="default">
-                                    <form onSubmit={onSubmit} className="flex flex-col gap-4">
-                                        <div className="md:col-span-2">
+                                    <form onSubmit={onSubmit} className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <div className="sm:col-span-2">
                                             <TextField
                                                 name="patientName"
                                                 defaultValue={allAppoint?.patientName}
@@ -125,18 +125,20 @@ export function UpdateUserModal({ allAppoint, onUpdateSuccess }) {
                                             <FieldError />
                                         </TextField>
 
-                                        <TextField
-                                            name="email"
-                                            defaultValue={allAppoint?.email}
-                                        >
-                                            <Label>Email</Label>
-                                            <Input
-                                                type="email"
-                                                placeholder="example@gmail.com"
-                                                className="rounded-2xl"
-                                            />
-                                            <FieldError />
-                                        </TextField>
+                                        <div className="sm:col-span-2">
+                                            <TextField
+                                                name="email"
+                                                defaultValue={allAppoint?.email}
+                                            >
+                                                <Label>Email</Label>
+                                                <Input
+                                                    type="email"
+                                                    placeholder="example@gmail.com"
+                                                    className="rounded-2xl"
+                                                />
+                                                <FieldError />
+                                            </TextField>
+                                        </div>
 
                                         <TextField
                                             name="date"
@@ -156,15 +158,16 @@ export function UpdateUserModal({ allAppoint, onUpdateSuccess }) {
                                             <FieldError />
                                         </TextField>
 
-                                        <Modal.Footer>
+                                        <Modal.Footer className="sm:col-span-2 flex flex-col-reverse sm:flex-row gap-2 sm:gap-3">
                                             <Button
                                                 type="button"
                                                 variant="secondary"
                                                 onPress={() => setIsOpen(false)}
+                                                className="w-full sm:w-auto"
                                             >
                                                 Cancel
                                             </Button>
-                                            <Button type="submit">Save</Button>
+                                            <Button type="submit" className="w-full sm:w-auto">Save</Button>
                                         </Modal.Footer>
                                     </form>
                                 </Surface>

@@ -45,7 +45,7 @@ export function UpdateUserModal() {
             <Modal isOpen={isOpen} onOpenChange={setIsOpen}>
                 <Modal.Backdrop>
                     <Modal.Container placement="auto">
-                        <Modal.Dialog className="sm:max-w-md">
+                        <Modal.Dialog className="w-[95vw] sm:max-w-md max-h-[90vh] overflow-y-auto">
                             <Modal.CloseTrigger />
 
                             <Modal.Header>
@@ -55,7 +55,7 @@ export function UpdateUserModal() {
                                 <Modal.Heading>Update User Info</Modal.Heading>
                             </Modal.Header>
 
-                            <Modal.Body className="p-6">
+                            <Modal.Body className="p-4 sm:p-6">
                                 <Surface variant="default">
                                     <form onSubmit={onSubmit} className="flex flex-col gap-4">
                                         
@@ -69,16 +69,17 @@ export function UpdateUserModal() {
                                             <Input placeholder="Enter Photo URL" required />
                                         </TextField>
 
-                                        <Modal.Footer>
+                                        <Modal.Footer className="flex flex-col-reverse sm:flex-row gap-2 sm:gap-3">
                                             <Button 
                                                 type="button" 
                                                 variant="secondary" 
                                                 onPress={() => setIsOpen(false)}
+                                                className="w-full sm:w-auto"
                                             >
                                                 Cancel
                                             </Button>
 
-                                            <Button type="submit">
+                                            <Button type="submit" className="w-full sm:w-auto">
                                                 Save
                                             </Button>
                                         </Modal.Footer>

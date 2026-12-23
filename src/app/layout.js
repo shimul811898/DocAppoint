@@ -31,10 +31,10 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full mx-auto max-w-7xl flex flex-col">
+      <body className="min-h-full w-full flex flex-col overflow-x-clip">
         <PageLoader />
         <Navbar />
-        {children}
+        <main className="flex-1 w-full">{children}</main>
         <Footer />
         <Toaster
           position="top-center"

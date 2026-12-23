@@ -54,8 +54,8 @@ const LoginPage = () => {
     }
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4">
-            <fieldset className="bg-white shadow-2xl rounded-2xl w-full max-w-sm p-6 space-y-4">
+        <div className="min-h-[calc(100vh-5rem)] flex items-center justify-center bg-gray-50 px-4 py-8 sm:py-12">
+            <fieldset className="bg-white shadow-2xl rounded-2xl w-full max-w-sm sm:max-w-md p-5 sm:p-7 space-y-4">
 
 
                 <div className="text-center space-y-1">

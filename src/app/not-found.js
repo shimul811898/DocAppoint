@@ -10,13 +10,13 @@ const NotFound = () => {
   };
 
   return (
-    <div className="flex min-h-screen w-full items-center justify-center bg-gray-100 px-4 py-12 font-sans">
-      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl border border-gray-100 p-8 md:p-10 text-center transition-all duration-300 hover:shadow-2xl">
+    <div className="flex min-h-[calc(100vh-5rem)] w-full items-center justify-center bg-gray-100 px-4 py-10 sm:py-12 font-sans">
+      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl border border-gray-100 p-6 sm:p-8 md:p-10 text-center transition-all duration-300 hover:shadow-2xl">
 
-        <h1 className="animate-bounce text-7xl md:text-8xl font-black tracking-tight bg-gradient-to-r from-cyan-500 to-blue-600 bg-clip-text text-transparent select-none">
+        <h1 className="animate-bounce text-6xl sm:text-7xl md:text-8xl font-black tracking-tight bg-gradient-to-r from-cyan-500 to-blue-600 bg-clip-text text-transparent select-none">
           404
         </h1>
-        <h2 className="mt-6 text-2xl font-bold tracking-tight text-gray-900">
+        <h2 className="mt-4 sm:mt-6 text-xl sm:text-2xl font-bold tracking-tight text-gray-900">
           Page Not Found
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-gray-500">

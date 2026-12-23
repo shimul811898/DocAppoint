@@ -31,14 +31,14 @@ const DashBoard = ({ allAppoint, onDeleteSuccess, onUpdateSuccess }) => {
   };
 
   return (
-    <div className="max-w-md w-full mx-auto bg-white rounded-2xl border border-slate-100 shadow-md p-6 hover:shadow-xl transition-all duration-300">
-      <div className="mb-4">
-        <p className="text-sm text-slate-400">Appointment Details</p>
+    <div className="max-w-md w-full mx-auto bg-white rounded-2xl border border-slate-100 shadow-md p-4 sm:p-6 hover:shadow-xl transition-all duration-300">
+      <div className="mb-3 sm:mb-4">
+        <p className="text-xs sm:text-sm text-slate-400">Appointment Details</p>
       </div>
 
-      <div className="space-y-2 text-sm text-slate-600">
+      <div className="space-y-2 text-sm text-slate-600 break-words">
         <p className="font-bold"><span>PatientName:</span> {patientName}</p>
-        <p><span className="font-semibold">Email:</span> {email}</p>
+        <p className="break-all"><span className="font-semibold">Email:</span> {email}</p>
         <p><span className="font-semibold">Doctor:</span> {doctorName}</p>
         <p><span className="font-semibold">Gender:</span> {gender}</p>
         <p><span className="font-semibold">Phone:</span> {phone}</p>
@@ -47,14 +47,14 @@ const DashBoard = ({ allAppoint, onDeleteSuccess, onUpdateSuccess }) => {
         <p><span className="font-semibold">Age:</span> {age}</p>
       </div>
 
-      <div className="flex items-center gap-3 mt-6">
-        <div>
+      <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 mt-5 sm:mt-6">
+        <div className="flex-1 sm:flex-initial">
           <UpdateUserModal allAppoint={allAppoint} onUpdateSuccess={onUpdateSuccess} />
         </div>
 
         <button
           onClick={handleDelete}
-          className="flex items-center gap-2 px-4 py-2 rounded-full bg-red-500 text-white font-medium hover:bg-red-600 transition"
+          className="flex-1 sm:flex-initial justify-center flex items-center gap-2 px-4 py-2 rounded-full bg-red-500 text-white text-sm font-medium hover:bg-red-600 transition"
         >
           <FaTrash />
           Delete

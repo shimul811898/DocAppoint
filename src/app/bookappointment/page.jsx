@@ -46,11 +46,12 @@ const BookForm = () => {
   };
 
   return (
-    <form
-      onSubmit={onSubmit}
-      className="p-10 space-y-8 max-w-4xl mx-auto shadow my-6 rounded-2xl"
-    >
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div className="w-full px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <form
+        onSubmit={onSubmit}
+        className="p-5 sm:p-8 lg:p-10 space-y-6 sm:space-y-8 max-w-4xl mx-auto bg-white shadow-lg border border-slate-100 rounded-2xl sm:rounded-3xl"
+      >
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8">
 
         <div className="md:col-span-2">
           <TextField name="patientName" isRequired>
@@ -130,7 +131,7 @@ const BookForm = () => {
         </div>
       </div>
 
-      <div className="flex gap-4">
+      <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
         <Button
           type="submit"
           className="w-full bg-cyan-500 text-white rounded-2xl py-3"
@@ -146,7 +147,8 @@ const BookForm = () => {
           Cancel
         </Button>
       </div>
-    </form>
+      </form>
+    </div>
   );
 };
 

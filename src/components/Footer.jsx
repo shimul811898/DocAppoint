@@ -8,13 +8,13 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="max-w-7xl relative bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 rounded-t-[48px] overflow-hidden border-t border-slate-200/60 shadow-[0_-12px_40px_rgba(0,0,0,0.02)]">
-      <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-blue-200/20 blur-[100px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-cyan-200/20 blur-[100px] rounded-full pointer-events-none" />
+    <footer className="w-full max-w-7xl mx-auto relative bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 rounded-t-[28px] sm:rounded-t-[40px] lg:rounded-t-[48px] overflow-hidden border-t border-slate-200/60 shadow-[0_-12px_40px_rgba(0,0,0,0.02)]">
+      <div className="absolute top-0 left-1/4 w-[240px] h-[240px] sm:w-[400px] sm:h-[400px] bg-blue-200/20 blur-[100px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-[240px] h-[240px] sm:w-[400px] sm:h-[400px] bg-cyan-200/20 blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-16 lg:py-20">
+      <div className="relative max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-12 sm:py-16 lg:py-20">
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-8">
           
           <div className="space-y-6">
             <div>
@@ -118,7 +118,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-slate-200 mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-semibold text-slate-400">
+        <div className="border-t border-slate-200 mt-10 sm:mt-16 pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-semibold text-slate-400 text-center sm:text-left">
           <p>© 2026 DocAppoint. All Rights Reserved.</p>
 
           <div className="flex items-center gap-6">

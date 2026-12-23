@@ -25,18 +25,18 @@ const AllAppointpage = () => {
     });
 
     return (
-        <main className="min-h-screen bg-slate-50 py-12 px-4 sm:px-6 lg:px-8">
+        <main className="min-h-screen bg-slate-50 py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto">
-                <div className="text-center mb-12">
-                    <h1 className="text-4xl font-extrabold text-slate-900 tracking-tight sm:text-5xl">
+                <div className="text-center mb-8 sm:mb-12">
+                    <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight sm:text-4xl lg:text-5xl">
                         All Appointments
                     </h1>
-                    <p className="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+                    <p className="mt-3 sm:mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
                         View and manage all booked doctor appointments. Find your scheduled consultations and care details.
                     </p>
                 </div>
 
-                <div className="max-w-md mx-auto mb-12">
+                <div className="max-w-md mx-auto mb-8 sm:mb-12">
                     <div className="relative flex items-center w-full h-12 rounded-xl border-2 border-slate-200 bg-white px-3 focus-within:border-blue-500 transition-all shadow-sm">
                         <div className="flex items-center pr-2">
                             <Search className="w-5 h-5 text-gray-400" />
@@ -63,7 +63,7 @@ const AllAppointpage = () => {
                 </div>
 
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
                     {filteredAppointments.map(appointment =>
                         <AppoinmentCard key={appointment._id} allAppoint={appointment} />
                     )}
