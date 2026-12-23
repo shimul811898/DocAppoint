@@ -5,7 +5,7 @@ import { FaStar, FaArrowRight, FaCheckSquare } from "react-icons/fa";
 const Banner = () => {
   return (
     <div className="px-3 sm:px-6 lg:px-8 mt-3 sm:mt-6 mb-12 sm:mb-16 lg:mb-24">
-      <section className="relative max-w-7xl mx-auto overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] bg-white shadow-[0_32px_120px_rgba(0,0,0,0.06)] border border-slate-100/80">
+      <section className="relative w-full overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[38px] bg-white shadow-[0_32px_120px_rgba(0,0,0,0.06)] border border-slate-100/80">
         <div className="absolute -top-32 -left-32 w-[300px] h-[300px] sm:w-[450px] sm:h-[450px] lg:w-[600px] lg:h-[600px] bg-blue-400/20 blur-[130px] rounded-full animate-pulse duration-[8000ms]" />
         <div className="absolute -bottom-32 -right-32 w-[300px] h-[300px] sm:w-[450px] sm:h-[450px] lg:w-[600px] lg:h-[600px] bg-cyan-400/20 blur-[130px] rounded-full animate-pulse duration-[6000ms]" />
 

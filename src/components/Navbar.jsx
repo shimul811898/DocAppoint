@@ -16,13 +16,13 @@ const Navbar = () => {
 
   return (
     <div className="w-full sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 shadow-[0_2px_20px_rgba(0,0,0,0.02)]">
-      <nav className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-3 sm:py-3.5">
+      <nav className="w-full flex items-center justify-between px-4 sm:px-6 lg:px-10 py-3 sm:py-3.5">
 
 
         <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
           <div className="relative overflow-hidden rounded-xl transition-transform group-hover:scale-105">
             <Image
-              src="/assets/navlogo.jpg"
+              src="/assets/Navlogo.jpg"
               alt="NavLogo"
               width={48}
               height={48}

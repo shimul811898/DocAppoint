@@ -8,11 +8,11 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="w-full max-w-7xl mx-auto relative bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 rounded-t-[28px] sm:rounded-t-[40px] lg:rounded-t-[48px] overflow-hidden border-t border-slate-200/60 shadow-[0_-12px_40px_rgba(0,0,0,0.02)]">
+    <footer className="w-full relative bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 rounded-t-[28px] sm:rounded-t-[40px] lg:rounded-t-[48px] overflow-hidden border-t border-slate-200/60 shadow-[0_-12px_40px_rgba(0,0,0,0.02)]">
       <div className="absolute top-0 left-1/4 w-[240px] h-[240px] sm:w-[400px] sm:h-[400px] bg-blue-200/20 blur-[100px] rounded-full pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-[240px] h-[240px] sm:w-[400px] sm:h-[400px] bg-cyan-200/20 blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-12 sm:py-16 lg:py-20">
+      <div className="relative w-full px-5 sm:px-10 lg:px-16 py-12 sm:py-16 lg:py-20">
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-8">
           

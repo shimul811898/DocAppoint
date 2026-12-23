@@ -4,9 +4,9 @@ import AppoinmentInfo from "./Tabs/page";
 
 export const AllAppointpage = () => {
   return (
-    <main className="min-h-screen bg-slate-50 py-8 sm:py-12 px-3 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-slate-50 py-8 sm:py-12 px-3 sm:px-6 lg:px-10">
 
-      <div className="max-w-7xl mx-auto">
+      <div className="w-full">
 
         <div className="text-center mb-8 sm:mb-12 max-w-2xl mx-auto px-1">
           <div className="border-b border-gray-200 pb-4 sm:pb-5">

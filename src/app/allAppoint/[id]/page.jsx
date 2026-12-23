@@ -72,7 +72,7 @@ const AllAppointDetailspage = async ({ params }) => {
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-cyan-50 py-6 sm:py-10 lg:py-12 px-3 sm:px-6 md:px-10">
-            <div className="max-w-7xl mx-auto">
+            <div className="w-full">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 bg-white shadow-2xl rounded-2xl sm:rounded-[32px] lg:rounded-[40px] overflow-hidden border border-slate-100">
 
                     <div className="relative group overflow-hidden h-[300px] sm:h-[420px] lg:h-auto lg:min-h-[650px]">

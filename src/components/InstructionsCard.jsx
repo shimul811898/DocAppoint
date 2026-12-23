@@ -9,7 +9,7 @@ import {
 
 const Instructions = () => {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-10 sm:py-14 lg:py-16">
+    <section className="w-full px-4 sm:px-8 lg:px-16 py-10 sm:py-14 lg:py-16">
       <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16 space-y-3 sm:space-y-4">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 border border-blue-100 px-4 py-1.5 text-xs font-bold text-blue-600 uppercase tracking-wider">
           Patient Guide

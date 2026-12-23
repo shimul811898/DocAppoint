@@ -25,8 +25,8 @@ const AllAppointpage = () => {
     });
 
     return (
-        <main className="min-h-screen bg-slate-50 py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
-            <div className="max-w-7xl mx-auto">
+        <main className="min-h-screen bg-slate-50 py-8 sm:py-12 px-4 sm:px-6 lg:px-10">
+            <div className="w-full">
                 <div className="text-center mb-8 sm:mb-12">
                     <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight sm:text-4xl lg:text-5xl">
                         All Appointments

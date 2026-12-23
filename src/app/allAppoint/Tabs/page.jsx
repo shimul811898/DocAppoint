@@ -64,8 +64,8 @@ const AppoinmentInfo = () => {
   }
 
   return (
-    <main className="min-h-[50vh] bg-slate-50 py-6 sm:py-10 px-2 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <main className="min-h-[50vh] bg-slate-50 py-6 sm:py-10 px-2 sm:px-6 lg:px-10">
+      <div className="w-full">
         {bookappointments.length === 0 ? (
           <div className="text-center py-12 sm:py-16">
             <p className="text-slate-400 text-base sm:text-lg">No appointments found for your account.</p>
